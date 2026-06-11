@@ -1,0 +1,13 @@
+NAME="TenebraOS"
+PRETTY_NAME="TenebraOS 1.0"
+VERSION="1.0"
+VERSION_ID=1.0
+ID=tenebra
+ID_LIKE=arch
+BUILD_ID=rolling
+ANSI_COLOR="0;35"
+HOME_URL="https://tenebraos.org/"
+DOCUMENTATION_URL="https://tenebraos.org/"
+SUPPORT_URL="https://tenebraos.org/"
+BUG_REPORT_URL="https://tenebraos.org/"
+LOGO=tenebra

@@ -1,0 +1,16 @@
+# makepkg build artifacts
+pkg/
+src/
+*.pkg.tar.zst
+*.bak
+
+# never ship credentials
+.env
+.netrc
+*.key
+*.gpg
+.gnupg/
+
+# editor / OS noise
+.DS_Store
+*.swp

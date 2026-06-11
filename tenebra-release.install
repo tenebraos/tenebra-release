@@ -1,0 +1,6 @@
+post_install() {
+    /usr/bin/tenebra-apply-release
+}
+post_upgrade() {
+    /usr/bin/tenebra-apply-release
+}

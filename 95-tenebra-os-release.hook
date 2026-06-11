@@ -1,0 +1,11 @@
+[Trigger]
+Operation = Install
+Operation = Upgrade
+Type = Package
+Target = filesystem
+Target = tenebra-release
+
+[Action]
+Description = Applying TenebraOS branding to os-release...
+When = PostTransaction
+Exec = /usr/bin/tenebra-apply-release

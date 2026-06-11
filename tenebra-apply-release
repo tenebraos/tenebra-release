@@ -1,0 +1,6 @@
+#!/bin/sh
+# Re-assert TenebraOS identity over the stock Arch files.
+install -Dm644 /usr/share/tenebra/os-release  /usr/lib/os-release
+install -Dm644 /usr/share/tenebra/lsb-release  /etc/lsb-release
+# /etc/os-release should resolve to the branded /usr/lib/os-release
+[ -e /etc/os-release ] || ln -sf ../usr/lib/os-release /etc/os-release
